@@ -1,0 +1,2 @@
+Para acessar o sistema de E-commerce quick, é necessario apenas a utilização de um browser (Google Chrome, Mozilla Firefox, Microsoft EDGE, ect), e um ponto de acesso a internet.
+Para acessar o sistema deve-se acessar o link: quicksupermercados.com.br
